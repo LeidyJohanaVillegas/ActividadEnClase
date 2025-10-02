@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ActividadEnClase.Domain/1.0.0": {
+        "runtime": {
+          "ActividadEnClase.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ActividadEnClase.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+/workspaces/ActividadEnClase/ActividadEnClase.Domain/bin/Debug/net9.0/ActividadEnClase.Domain.deps.json
+/workspaces/ActividadEnClase/ActividadEnClase.Domain/bin/Debug/net9.0/ActividadEnClase.Domain.dll
+/workspaces/ActividadEnClase/ActividadEnClase.Domain/bin/Debug/net9.0/ActividadEnClase.Domain.pdb
+/workspaces/ActividadEnClase/ActividadEnClase.Domain/obj/Debug/net9.0/ActividadEnClase.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/ActividadEnClase/ActividadEnClase.Domain/obj/Debug/net9.0/ActividadEnClase.Domain.AssemblyInfoInputs.cache
+/workspaces/ActividadEnClase/ActividadEnClase.Domain/obj/Debug/net9.0/ActividadEnClase.Domain.AssemblyInfo.cs
+/workspaces/ActividadEnClase/ActividadEnClase.Domain/obj/Debug/net9.0/ActividadEnClase.Domain.csproj.CoreCompileInputs.cache
+/workspaces/ActividadEnClase/ActividadEnClase.Domain/obj/Debug/net9.0/ActividadEnClase.Domain.dll
+/workspaces/ActividadEnClase/ActividadEnClase.Domain/obj/Debug/net9.0/refint/ActividadEnClase.Domain.dll
+/workspaces/ActividadEnClase/ActividadEnClase.Domain/obj/Debug/net9.0/ActividadEnClase.Domain.pdb
+/workspaces/ActividadEnClase/ActividadEnClase.Domain/obj/Debug/net9.0/ref/ActividadEnClase.Domain.dll

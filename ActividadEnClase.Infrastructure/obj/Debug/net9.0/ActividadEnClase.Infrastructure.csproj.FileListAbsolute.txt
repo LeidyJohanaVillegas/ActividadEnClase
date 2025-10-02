@@ -1,0 +1,17 @@
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/bin/Debug/net9.0/ActividadEnClase.Infrastructure.deps.json
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/bin/Debug/net9.0/ActividadEnClase.Infrastructure.dll
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/bin/Debug/net9.0/ActividadEnClase.Infrastructure.pdb
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/bin/Debug/net9.0/ActividadEnClase.Application.dll
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/bin/Debug/net9.0/ActividadEnClase.Domain.dll
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/bin/Debug/net9.0/ActividadEnClase.Domain.pdb
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/bin/Debug/net9.0/ActividadEnClase.Application.pdb
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/obj/Debug/net9.0/ActividadEnClase.Infrastructure.csproj.AssemblyReference.cache
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/obj/Debug/net9.0/ActividadEnClase.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/obj/Debug/net9.0/ActividadEnClase.Infrastructure.AssemblyInfoInputs.cache
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/obj/Debug/net9.0/ActividadEnClase.Infrastructure.AssemblyInfo.cs
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/obj/Debug/net9.0/ActividadEnClase.Infrastructure.csproj.CoreCompileInputs.cache
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/obj/Debug/net9.0/Activida.29AC102C.Up2Date
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/obj/Debug/net9.0/ActividadEnClase.Infrastructure.dll
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/obj/Debug/net9.0/refint/ActividadEnClase.Infrastructure.dll
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/obj/Debug/net9.0/ActividadEnClase.Infrastructure.pdb
+/workspaces/ActividadEnClase/ActividadEnClase.Infrastructure/obj/Debug/net9.0/ref/ActividadEnClase.Infrastructure.dll

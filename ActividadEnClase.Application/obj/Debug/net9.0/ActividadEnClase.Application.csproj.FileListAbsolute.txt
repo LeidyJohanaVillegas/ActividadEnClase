@@ -1,0 +1,15 @@
+/workspaces/ActividadEnClase/ActividadEnClase.Application/bin/Debug/net9.0/ActividadEnClase.Application.deps.json
+/workspaces/ActividadEnClase/ActividadEnClase.Application/bin/Debug/net9.0/ActividadEnClase.Application.dll
+/workspaces/ActividadEnClase/ActividadEnClase.Application/bin/Debug/net9.0/ActividadEnClase.Application.pdb
+/workspaces/ActividadEnClase/ActividadEnClase.Application/bin/Debug/net9.0/ActividadEnClase.Domain.dll
+/workspaces/ActividadEnClase/ActividadEnClase.Application/bin/Debug/net9.0/ActividadEnClase.Domain.pdb
+/workspaces/ActividadEnClase/ActividadEnClase.Application/obj/Debug/net9.0/ActividadEnClase.Application.csproj.AssemblyReference.cache
+/workspaces/ActividadEnClase/ActividadEnClase.Application/obj/Debug/net9.0/ActividadEnClase.Application.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/ActividadEnClase/ActividadEnClase.Application/obj/Debug/net9.0/ActividadEnClase.Application.AssemblyInfoInputs.cache
+/workspaces/ActividadEnClase/ActividadEnClase.Application/obj/Debug/net9.0/ActividadEnClase.Application.AssemblyInfo.cs
+/workspaces/ActividadEnClase/ActividadEnClase.Application/obj/Debug/net9.0/ActividadEnClase.Application.csproj.CoreCompileInputs.cache
+/workspaces/ActividadEnClase/ActividadEnClase.Application/obj/Debug/net9.0/Activida.F5FDB54B.Up2Date
+/workspaces/ActividadEnClase/ActividadEnClase.Application/obj/Debug/net9.0/ActividadEnClase.Application.dll
+/workspaces/ActividadEnClase/ActividadEnClase.Application/obj/Debug/net9.0/refint/ActividadEnClase.Application.dll
+/workspaces/ActividadEnClase/ActividadEnClase.Application/obj/Debug/net9.0/ActividadEnClase.Application.pdb
+/workspaces/ActividadEnClase/ActividadEnClase.Application/obj/Debug/net9.0/ref/ActividadEnClase.Application.dll

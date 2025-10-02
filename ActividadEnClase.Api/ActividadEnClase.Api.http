@@ -1,0 +1,31 @@
+### Get all companies
+GET https://localhost:5001/api/companies
+Accept: application/json
+
+### Get company by ID
+GET https://localhost:5001/api/companies/1
+Accept: application/json
+
+### Create a new company
+POST https://localhost:5001/api/companies
+Content-Type: application/json
+
+{
+  "name": "Empresa Ejemplo S.A.",
+  "niu": "12345678-9",
+  "address": "Calle Principal 123",
+  "cityId": 1,
+  "email": "contacto@empresaejemplo.com"
+}
+
+### Create another company
+POST https://localhost:5001/api/companies
+Content-Type: application/json
+
+{
+  "name": "Comercial ABC Ltda.",
+  "niu": "87654321-0",
+  "address": "Avenida Central 456",
+  "cityId": 2,
+  "email": "info@comercialabc.com"
+}
